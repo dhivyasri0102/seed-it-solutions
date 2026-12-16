@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T15:20:27.717Z",
+  "lastSynced": "2026-12-16T15:22:33.271Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -77,6 +77,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-16T15:20:27.717Z"
+    },
+    "Q0.5": {
+      "questionId": "Q0.5",
+      "title": "Read and Print Integer",
+      "slug": "basic-level-0-datatypes-5",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.5-read-and-print-integer",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T15:22:33.271Z"
     }
   },
   "projects": {}
