@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T15:53:54.440Z",
+  "lastSynced": "2026-12-16T15:57:51.234Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -267,6 +267,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-16T15:53:54.440Z"
+    },
+    "Q0.24": {
+      "questionId": "Q0.24",
+      "title": "Maximum of Two Numbers using Ternary",
+      "slug": "basic-level-1-datatypes-4",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T15:57:51.234Z"
     }
   },
   "projects": {}
