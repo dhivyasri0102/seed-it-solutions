@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T15:32:59.374Z",
+  "lastSynced": "2026-12-16T15:35:28.445Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -153,6 +153,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-16T15:32:59.374Z"
+    },
+    "Q0.9": {
+      "questionId": "Q0.9",
+      "title": "Print Integer with Explicit Sign",
+      "slug": "basic-level-0-datatypes-9",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T15:35:28.445Z"
     }
   },
   "projects": {}
