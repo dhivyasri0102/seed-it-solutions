@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T15:35:28.445Z",
+  "lastSynced": "2026-12-16T15:39:39.028Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -172,6 +172,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-16T15:35:28.445Z"
+    },
+    "Q0.14": {
+      "questionId": "Q0.14",
+      "title": "ASCII Code to Character",
+      "slug": "basic-level-0-datatypes-13-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.14-ascii-code-to-character",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T15:39:39.028Z"
     }
   },
   "projects": {}
