@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T16:29:38.206Z",
+  "lastSynced": "2026-12-16T16:32:15.557Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -438,6 +438,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-16T16:29:38.206Z"
+    },
+    "Q0.30": {
+      "questionId": "Q0.30",
+      "title": "Sort Four Integers",
+      "slug": "basic-level-1-datatypes-10",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.30-sort-four-integers",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T16:32:15.557Z"
     }
   },
   "projects": {}
