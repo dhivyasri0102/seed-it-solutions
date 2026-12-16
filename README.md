@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-20%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-20-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-21%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-21-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 20 | Math |
+| **Level 1** | 21 | Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 20 solutions
+- **JAVA**: 21 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-16 | [Q0.13 - Area of a Circle](./Problems/Level-1/Math/Q0.13-area-of-a-circle) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.13-area-of-a-circle) |
 | 2026-12-16 | [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.12-product-of-two-integers) |
 | 2026-12-16 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) |
 | 2026-12-16 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
@@ -44,9 +45,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (20 Problems)</b></summary>
+<summary><b>Level 1 (21 Problems)</b></summary>
 
-#### Math (20)
+#### Math (21)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (java)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
@@ -60,6 +61,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) — `Beginner` (java)
 - [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) — `Beginner` (java)
 - [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) — `Beginner` (java)
+- [Q0.13 - Area of a Circle](./Problems/Level-1/Math/Q0.13-area-of-a-circle) — `Beginner` (java)
 - [Q0.14 - ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) — `Beginner` (java)
 - [Q0.15 - Float to Integer Truncation](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) — `Beginner` (java)
 - [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) — `Beginner` (java)
