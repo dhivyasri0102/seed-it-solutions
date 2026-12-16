@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T16:47:40.103Z",
+  "lastSynced": "2026-12-16T16:54:56.996Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -533,6 +533,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-16T16:47:40.103Z"
+    },
+    "Q0.39": {
+      "questionId": "Q0.39",
+      "title": "Day of Week from Number",
+      "slug": "basic-level-0-conditional-statements-8",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.39-day-of-week-from-number",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T16:54:56.996Z"
     }
   },
   "projects": {}

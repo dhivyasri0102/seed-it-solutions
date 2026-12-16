@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-28%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-28-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-29%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-29-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 28 | Math |
+| **Level 1** | 29 | Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 28 solutions
+- **JAVA**: 29 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-16 | [Q0.39 - Day of Week from Number](./Problems/Level-1/Math/Q0.39-day-of-week-from-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.39-day-of-week-from-number) |
 | 2026-12-16 | [Q0.35 - Check Divisibility by 3](./Problems/Level-1/Math/Q0.35-check-divisibility-by-3) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.35-check-divisibility-by-3) |
 | 2026-12-16 | [Q0.34 - Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) |
 | 2026-12-16 | [Q0.33 - Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) |
@@ -44,14 +45,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-16 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) |
 | 2026-12-16 | [Q0.6 - Read and Print Character](./Problems/Level-1/Math/Q0.6-read-and-print-character) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.6-read-and-print-character) |
 | 2026-12-16 | [Q0.5 - Read and Print Integer](./Problems/Level-1/Math/Q0.5-read-and-print-integer) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.5-read-and-print-integer) |
-| 2026-12-16 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (28 Problems)</b></summary>
+<summary><b>Level 1 (29 Problems)</b></summary>
 
-#### Math (28)
+#### Math (29)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (java)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
@@ -81,6 +81,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.34 - Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) — `Beginner` (java)
 - [Q0.35 - Check Divisibility by 3](./Problems/Level-1/Math/Q0.35-check-divisibility-by-3) — `Beginner` (java)
 - [Q0.37 - Leap Year Checker](./Problems/Level-1/Math/Q0.37-leap-year-checker) — `Beginner` (java)
+- [Q0.39 - Day of Week from Number](./Problems/Level-1/Math/Q0.39-day-of-week-from-number) — `Beginner` (java)
 
 </details>
 
