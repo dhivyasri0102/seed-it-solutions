@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T16:13:40.084Z",
+  "lastSynced": "2026-12-16T16:15:21.569Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -362,6 +362,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-16T16:13:40.084Z"
+    },
+    "Q0.12": {
+      "questionId": "Q0.12",
+      "title": "Product of Two Integers",
+      "slug": "basic-level-0-datatypes-12",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.12-product-of-two-integers",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T16:15:21.569Z"
     }
   },
   "projects": {}
