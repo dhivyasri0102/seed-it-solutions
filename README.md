@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-25%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-25-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-26%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-26-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 25 | Math |
+| **Level 1** | 26 | Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 25 solutions
+- **JAVA**: 26 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-16 | [Q0.33 - Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) |
 | 2026-12-16 | [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/Math/Q0.32-odd-or-even-parity-check) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.32-odd-or-even-parity-check) |
 | 2026-12-16 | [Q0.30 - Sort Four Integers](./Problems/Level-1/Math/Q0.30-sort-four-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.30-sort-four-integers) |
 | 2026-12-16 | [Q0.29 - Sort Three Integers](./Problems/Level-1/Math/Q0.29-sort-three-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.29-sort-three-integers) |
@@ -44,14 +45,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-16 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
 | 2026-12-16 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |
 | 2026-12-16 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
-| 2026-12-16 | [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (25 Problems)</b></summary>
+<summary><b>Level 1 (26 Problems)</b></summary>
 
-#### Math (25)
+#### Math (26)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (java)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
@@ -77,6 +77,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.29 - Sort Three Integers](./Problems/Level-1/Math/Q0.29-sort-three-integers) — `Beginner` (java)
 - [Q0.30 - Sort Four Integers](./Problems/Level-1/Math/Q0.30-sort-four-integers) — `Beginner` (java)
 - [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/Math/Q0.32-odd-or-even-parity-check) — `Beginner` (java)
+- [Q0.33 - Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) — `Beginner` (java)
 - [Q0.37 - Leap Year Checker](./Problems/Level-1/Math/Q0.37-leap-year-checker) — `Beginner` (java)
 
 </details>
