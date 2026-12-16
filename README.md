@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-11%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-11-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-12%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-12-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 11 | Math |
+| **Level 1** | 12 | Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 11 solutions
+- **JAVA**: 12 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-16 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) |
 | 2026-12-16 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) |
 | 2026-12-16 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) |
 | 2026-12-16 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) |
@@ -35,9 +36,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (11 Problems)</b></summary>
+<summary><b>Level 1 (12 Problems)</b></summary>
 
-#### Math (11)
+#### Math (12)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (java)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
@@ -50,6 +51,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) — `Beginner` (java)
 - [Q0.14 - ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) — `Beginner` (java)
 - [Q0.15 - Float to Integer Truncation](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) — `Beginner` (java)
+- [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) — `Beginner` (java)
 
 </details>
 
