@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T05:30:02.814Z",
+  "lastSynced": "2026-12-17T05:35:03.923Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -780,6 +780,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T05:30:02.814Z"
+    },
+    "Q0.51": {
+      "questionId": "Q0.51",
+      "title": "Check Odd or Even Without Arithmetic Operators",
+      "slug": "basic-level-1-conditional-statements-10",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T05:35:03.923Z"
     }
   },
   "projects": {}
