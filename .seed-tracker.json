@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T03:59:31.661Z",
+  "lastSynced": "2026-12-17T04:04:57.941Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -628,6 +628,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T03:59:31.661Z"
+    },
+    "Q0.44": {
+      "questionId": "Q0.44",
+      "title": "Valid Triangle by Three Sides",
+      "slug": "basic-level-1-conditional-statements-3",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.44-valid-triangle-by-three-sides",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T04:04:57.941Z"
     }
   },
   "projects": {}
