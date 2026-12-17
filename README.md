@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-44%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-44-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-45%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-45-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 44 | Math |
+| **Level 1** | 45 | Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 44 solutions
+- **JAVA**: 45 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/Math/Q0.45-check-vowel-or-consonant) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.45-check-vowel-or-consonant) |
 | 2026-12-17 | [Q0.52 - Print Numbers from 1 to N](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) |
 | 2026-12-17 | [Q0.50 - Print 1 to N Using Goto](./Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto) |
 | 2026-12-17 | [Q0.51 - Check Odd or Even Without Arithmetic Operators](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) |
@@ -44,14 +45,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-16 | [Q0.29 - Sort Three Integers](./Problems/Level-1/Math/Q0.29-sort-three-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.29-sort-three-integers) |
 | 2026-12-16 | [Q0.37 - Leap Year Checker](./Problems/Level-1/Math/Q0.37-leap-year-checker) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.37-leap-year-checker) |
 | 2026-12-16 | [Q0.13 - Area of a Circle](./Problems/Level-1/Math/Q0.13-area-of-a-circle) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.13-area-of-a-circle) |
-| 2026-12-16 | [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.12-product-of-two-integers) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (44 Problems)</b></summary>
+<summary><b>Level 1 (45 Problems)</b></summary>
 
-#### Math (44)
+#### Math (45)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (java)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
@@ -88,6 +88,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.40 - Month Name from Number](./Problems/Level-1/Math/Q0.40-month-name-from-number) — `Beginner` (java)
 - [Q0.42 - Student Grade Calculator](./Problems/Level-1/Math/Q0.42-student-grade-calculator) — `Beginner` (java)
 - [Q0.44 - Valid Triangle by Three Sides](./Problems/Level-1/Math/Q0.44-valid-triangle-by-three-sides) — `Beginner` (java)
+- [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/Math/Q0.45-check-vowel-or-consonant) — `Beginner` (java)
 - [Q0.47 - Check Uppercase or Lowercase Letter](./Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter) — `Beginner` (java)
 - [Q0.48 - Simple Arithmetic Expression Evaluator](./Problems/Level-1/Math/Q0.48-simple-arithmetic-expression-evaluator) — `Beginner` (java)
 - [Q0.50 - Print 1 to N Using Goto](./Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto) — `Beginner` (java)
