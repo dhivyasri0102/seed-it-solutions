@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T03:42:32.129Z",
+  "lastSynced": "2026-12-17T03:49:01.141Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -590,6 +590,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T03:42:32.129Z"
+    },
+    "Q0.42": {
+      "questionId": "Q0.42",
+      "title": "Student Grade Calculator",
+      "slug": "basic-level-1-conditional-statements-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.42-student-grade-calculator",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T03:49:01.141Z"
     }
   },
   "projects": {}
