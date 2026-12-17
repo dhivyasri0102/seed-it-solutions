@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T04:30:06.662Z",
+  "lastSynced": "2026-12-17T04:34:51.136Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -666,6 +666,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T04:30:06.662Z"
+    },
+    "Q0.75": {
+      "questionId": "Q0.75",
+      "title": "Inverted Right Triangle Star Pattern",
+      "slug": "basic-level-0-patterns-4",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T04:34:51.136Z"
     }
   },
   "projects": {}
