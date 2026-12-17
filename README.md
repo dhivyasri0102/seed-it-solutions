@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-48%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-48-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-49%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-49-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 48 | Math |
+| **Level 1** | 49 | Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 48 solutions
+- **JAVA**: 49 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.61 - LCM of Two Numbers](./Problems/Level-1/Math/Q0.61-lcm-of-two-numbers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.61-lcm-of-two-numbers) |
 | 2026-12-17 | [Q0.58 - Print Even Numbers in Given Range](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) |
 | 2026-12-17 | [Q0.60 - Multiplication Table](./Problems/Level-1/Math/Q0.60-multiplication-table) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.60-multiplication-table) |
 | 2026-12-17 | [Q0.54 - Sum of Numbers from 1 to N](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) |
@@ -44,14 +45,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-16 | [Q0.34 - Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) |
 | 2026-12-16 | [Q0.33 - Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) |
 | 2026-12-16 | [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/Math/Q0.32-odd-or-even-parity-check) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.32-odd-or-even-parity-check) |
-| 2026-12-16 | [Q0.30 - Sort Four Integers](./Problems/Level-1/Math/Q0.30-sort-four-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.30-sort-four-integers) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (48 Problems)</b></summary>
+<summary><b>Level 1 (49 Problems)</b></summary>
 
-#### Math (48)
+#### Math (49)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (java)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
@@ -98,6 +98,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.58 - Print Even Numbers in Given Range](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) — `Beginner` (java)
 - [Q0.59 - Check Power of Two](./Problems/Level-1/Math/Q0.59-check-power-of-two) — `Beginner` (java)
 - [Q0.60 - Multiplication Table](./Problems/Level-1/Math/Q0.60-multiplication-table) — `Beginner` (java)
+- [Q0.61 - LCM of Two Numbers](./Problems/Level-1/Math/Q0.61-lcm-of-two-numbers) — `Beginner` (java)
 - [Q0.64 - Sum of Even Numbers from 1 to N](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) — `Beginner` (java)
 - [Q0.74 - Right Angled Triangle Star Pattern](./Problems/Level-1/Math/Q0.74-right-angled-triangle-star-pattern) — `Beginner` (java)
 - [Q0.75 - Inverted Right Triangle Star Pattern](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) — `Beginner` (java)
