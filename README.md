@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-51%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-51-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-52%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-52-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 51 | Math |
+| **Level 1** | 52 | Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 51 solutions
+- **JAVA**: 52 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.53 - Print Numbers in Given Range](./Problems/Level-1/Math/Q0.53-print-numbers-in-given-range) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.53-print-numbers-in-given-range) |
 | 2026-12-18 | [Q0.26 - Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) |
 | 2026-12-18 | [Q0.18 - Format Float with Variable Precision](./Problems/Level-1/Math/Q0.18-format-float-with-variable-precision) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.18-format-float-with-variable-precision) |
 | 2026-12-17 | [Q0.61 - LCM of Two Numbers](./Problems/Level-1/Math/Q0.61-lcm-of-two-numbers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.61-lcm-of-two-numbers) |
@@ -44,14 +45,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-16 | [Q0.40 - Month Name from Number](./Problems/Level-1/Math/Q0.40-month-name-from-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.40-month-name-from-number) |
 | 2026-12-16 | [Q0.39 - Day of Week from Number](./Problems/Level-1/Math/Q0.39-day-of-week-from-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.39-day-of-week-from-number) |
 | 2026-12-16 | [Q0.35 - Check Divisibility by 3](./Problems/Level-1/Math/Q0.35-check-divisibility-by-3) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.35-check-divisibility-by-3) |
-| 2026-12-16 | [Q0.34 - Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (51 Problems)</b></summary>
+<summary><b>Level 1 (52 Problems)</b></summary>
 
-#### Math (51)
+#### Math (52)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (java)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
@@ -96,6 +96,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.50 - Print 1 to N Using Goto](./Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto) — `Beginner` (java)
 - [Q0.51 - Check Odd or Even Without Arithmetic Operators](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) — `Beginner` (java)
 - [Q0.52 - Print Numbers from 1 to N](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) — `Beginner` (java)
+- [Q0.53 - Print Numbers in Given Range](./Problems/Level-1/Math/Q0.53-print-numbers-in-given-range) — `Beginner` (java)
 - [Q0.54 - Sum of Numbers from 1 to N](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) — `Beginner` (java)
 - [Q0.58 - Print Even Numbers in Given Range](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) — `Beginner` (java)
 - [Q0.59 - Check Power of Two](./Problems/Level-1/Math/Q0.59-check-power-of-two) — `Beginner` (java)

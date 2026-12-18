@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T06:48:27.487Z",
+  "lastSynced": "2026-12-18T06:51:20.480Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -970,6 +970,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T06:48:27.487Z"
+    },
+    "Q0.53": {
+      "questionId": "Q0.53",
+      "title": "Print Numbers in Given Range",
+      "slug": "basic-level-0-looping-2",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.53-print-numbers-in-given-range",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T06:51:20.480Z"
     }
   },
   "projects": {}
