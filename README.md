@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-54%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-54-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-55%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-55-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 54 | Math |
+| **Level 1** | 55 | Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 54 solutions
+- **JAVA**: 55 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.49 - Find Cartesian Quadrant of Point](./Problems/Level-1/Math/Q0.49-find-cartesian-quadrant-of-point) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.49-find-cartesian-quadrant-of-point) |
 | 2026-12-18 | [Q0.57 - Print Odd Numbers from 1 to N](./Problems/Level-1/Math/Q0.57-print-odd-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.57-print-odd-numbers-from-1-to-n) |
 | 2026-12-18 | [Q0.56 - Sum of Factorials from 1 to N](./Problems/Level-1/Math/Q0.56-sum-of-factorials-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.56-sum-of-factorials-from-1-to-n) |
 | 2026-12-18 | [Q0.53 - Print Numbers in Given Range](./Problems/Level-1/Math/Q0.53-print-numbers-in-given-range) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.53-print-numbers-in-given-range) |
@@ -44,14 +45,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.59 - Check Power of Two](./Problems/Level-1/Math/Q0.59-check-power-of-two) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.59-check-power-of-two) |
 | 2026-12-17 | [Q0.42 - Student Grade Calculator](./Problems/Level-1/Math/Q0.42-student-grade-calculator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.42-student-grade-calculator) |
 | 2026-12-17 | [Q0.36 - Divisibility by 3 and 5 (Hi-Hello)](./Problems/Level-1/Math/Q0.36-divisibility-by-3-and-5-hi-hello) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.36-divisibility-by-3-and-5-hi-hello) |
-| 2026-12-16 | [Q0.40 - Month Name from Number](./Problems/Level-1/Math/Q0.40-month-name-from-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.40-month-name-from-number) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (54 Problems)</b></summary>
+<summary><b>Level 1 (55 Problems)</b></summary>
 
-#### Math (54)
+#### Math (55)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (java)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
@@ -93,6 +93,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/Math/Q0.45-check-vowel-or-consonant) — `Beginner` (java)
 - [Q0.47 - Check Uppercase or Lowercase Letter](./Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter) — `Beginner` (java)
 - [Q0.48 - Simple Arithmetic Expression Evaluator](./Problems/Level-1/Math/Q0.48-simple-arithmetic-expression-evaluator) — `Beginner` (java)
+- [Q0.49 - Find Cartesian Quadrant of Point](./Problems/Level-1/Math/Q0.49-find-cartesian-quadrant-of-point) — `Beginner` (java)
 - [Q0.50 - Print 1 to N Using Goto](./Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto) — `Beginner` (java)
 - [Q0.51 - Check Odd or Even Without Arithmetic Operators](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) — `Beginner` (java)
 - [Q0.52 - Print Numbers from 1 to N](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) — `Beginner` (java)
