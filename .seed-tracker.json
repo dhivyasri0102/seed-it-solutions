@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T07:43:28.942Z",
+  "lastSynced": "2026-12-18T07:49:02.936Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -1198,6 +1198,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T07:43:28.942Z"
+    },
+    "Q0.77": {
+      "questionId": "Q0.77",
+      "title": "Reverse Number Triangle Pattern",
+      "slug": "basic-level-0-patterns-6",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.77-reverse-number-triangle-pattern",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T07:49:02.936Z"
     }
   },
   "projects": {}

@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-63%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-63-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-64%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-64-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 63 | Math |
+| **Level 1** | 64 | Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 63 solutions
+- **JAVA**: 64 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.77 - Reverse Number Triangle Pattern](./Problems/Level-1/Math/Q0.77-reverse-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.77-reverse-number-triangle-pattern) |
 | 2026-12-18 | [Q0.76 - Consecutive Number Triangle Pattern](./Problems/Level-1/Math/Q0.76-consecutive-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.76-consecutive-number-triangle-pattern) |
 | 2026-12-18 | [Q0.65 - Print Lowercase Alphabet N Times](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) |
 | 2026-12-18 | [Q0.46 - Classify Character Type](./Problems/Level-1/Math/Q0.46-classify-character-type) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.46-classify-character-type) |
@@ -44,14 +45,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.51 - Check Odd or Even Without Arithmetic Operators](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) |
 | 2026-12-17 | [Q0.47 - Check Uppercase or Lowercase Letter](./Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter) |
 | 2026-12-17 | [Q0.21 - Format Two Numbers with Width Padding](./Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding) |
-| 2026-12-17 | [Q0.48 - Simple Arithmetic Expression Evaluator](./Problems/Level-1/Math/Q0.48-simple-arithmetic-expression-evaluator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.48-simple-arithmetic-expression-evaluator) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (63 Problems)</b></summary>
+<summary><b>Level 1 (64 Problems)</b></summary>
 
-#### Math (63)
+#### Math (64)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (java)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
@@ -116,6 +116,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.74 - Right Angled Triangle Star Pattern](./Problems/Level-1/Math/Q0.74-right-angled-triangle-star-pattern) — `Beginner` (java)
 - [Q0.75 - Inverted Right Triangle Star Pattern](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) — `Beginner` (java)
 - [Q0.76 - Consecutive Number Triangle Pattern](./Problems/Level-1/Math/Q0.76-consecutive-number-triangle-pattern) — `Beginner` (java)
+- [Q0.77 - Reverse Number Triangle Pattern](./Problems/Level-1/Math/Q0.77-reverse-number-triangle-pattern) — `Beginner` (java)
 
 </details>
 
