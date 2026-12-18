@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-58%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-58-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-59%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-59-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 58 | Math |
+| **Level 1** | 59 | Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 58 solutions
+- **JAVA**: 59 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.62 - Integer Division Without Division Operator](./Problems/Level-1/Math/Q0.62-integer-division-without-division-operator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.62-integer-division-without-division-operator) |
 | 2026-12-18 | [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/Math/Q0.22-print-float-in-scientific-notation) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.22-print-float-in-scientific-notation) |
 | 2026-12-18 | [Q0.72 - Solid Square Star Pattern](./Problems/Level-1/Math/Q0.72-solid-square-star-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.72-solid-square-star-pattern) |
 | 2026-12-18 | [Q0.73 - Solid Rectangle Star Pattern](./Problems/Level-1/Math/Q0.73-solid-rectangle-star-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.73-solid-rectangle-star-pattern) |
@@ -44,14 +45,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.64 - Sum of Even Numbers from 1 to N](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) |
 | 2026-12-17 | [Q0.75 - Inverted Right Triangle Star Pattern](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) |
 | 2026-12-17 | [Q0.74 - Right Angled Triangle Star Pattern](./Problems/Level-1/Math/Q0.74-right-angled-triangle-star-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.74-right-angled-triangle-star-pattern) |
-| 2026-12-17 | [Q0.44 - Valid Triangle by Three Sides](./Problems/Level-1/Math/Q0.44-valid-triangle-by-three-sides) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.44-valid-triangle-by-three-sides) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (58 Problems)</b></summary>
+<summary><b>Level 1 (59 Problems)</b></summary>
 
-#### Math (58)
+#### Math (59)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (java)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
@@ -106,6 +106,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.59 - Check Power of Two](./Problems/Level-1/Math/Q0.59-check-power-of-two) — `Beginner` (java)
 - [Q0.60 - Multiplication Table](./Problems/Level-1/Math/Q0.60-multiplication-table) — `Beginner` (java)
 - [Q0.61 - LCM of Two Numbers](./Problems/Level-1/Math/Q0.61-lcm-of-two-numbers) — `Beginner` (java)
+- [Q0.62 - Integer Division Without Division Operator](./Problems/Level-1/Math/Q0.62-integer-division-without-division-operator) — `Beginner` (java)
 - [Q0.64 - Sum of Even Numbers from 1 to N](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) — `Beginner` (java)
 - [Q0.72 - Solid Square Star Pattern](./Problems/Level-1/Math/Q0.72-solid-square-star-pattern) — `Beginner` (java)
 - [Q0.73 - Solid Rectangle Star Pattern](./Problems/Level-1/Math/Q0.73-solid-rectangle-star-pattern) — `Beginner` (java)
