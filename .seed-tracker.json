@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T06:55:46.883Z",
+  "lastSynced": "2026-12-18T06:58:26.597Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -1008,6 +1008,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T06:55:46.883Z"
+    },
+    "Q0.57": {
+      "questionId": "Q0.57",
+      "title": "Print Odd Numbers from 1 to N",
+      "slug": "basic-level-0-looping-6",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.57-print-odd-numbers-from-1-to-n",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T06:58:26.597Z"
     }
   },
   "projects": {}
