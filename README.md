@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-60%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-60-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-61%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-61-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 60 | Math |
+| **Level 1** | 61 | Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 60 solutions
+- **JAVA**: 61 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.46 - Classify Character Type](./Problems/Level-1/Math/Q0.46-classify-character-type) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.46-classify-character-type) |
 | 2026-12-18 | [Q0.63 - Integer Multiplication Without Multiplication Operator](./Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator) |
 | 2026-12-18 | [Q0.62 - Integer Division Without Division Operator](./Problems/Level-1/Math/Q0.62-integer-division-without-division-operator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.62-integer-division-without-division-operator) |
 | 2026-12-18 | [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/Math/Q0.22-print-float-in-scientific-notation) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.22-print-float-in-scientific-notation) |
@@ -44,14 +45,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.48 - Simple Arithmetic Expression Evaluator](./Problems/Level-1/Math/Q0.48-simple-arithmetic-expression-evaluator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.48-simple-arithmetic-expression-evaluator) |
 | 2026-12-17 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/Math/Q0.20-print-newline-escape-literal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.20-print-newline-escape-literal) |
 | 2026-12-17 | [Q0.64 - Sum of Even Numbers from 1 to N](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) |
-| 2026-12-17 | [Q0.75 - Inverted Right Triangle Star Pattern](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (60 Problems)</b></summary>
+<summary><b>Level 1 (61 Problems)</b></summary>
 
-#### Math (60)
+#### Math (61)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (java)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
@@ -92,6 +92,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.42 - Student Grade Calculator](./Problems/Level-1/Math/Q0.42-student-grade-calculator) — `Beginner` (java)
 - [Q0.44 - Valid Triangle by Three Sides](./Problems/Level-1/Math/Q0.44-valid-triangle-by-three-sides) — `Beginner` (java)
 - [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/Math/Q0.45-check-vowel-or-consonant) — `Beginner` (java)
+- [Q0.46 - Classify Character Type](./Problems/Level-1/Math/Q0.46-classify-character-type) — `Beginner` (java)
 - [Q0.47 - Check Uppercase or Lowercase Letter](./Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter) — `Beginner` (java)
 - [Q0.48 - Simple Arithmetic Expression Evaluator](./Problems/Level-1/Math/Q0.48-simple-arithmetic-expression-evaluator) — `Beginner` (java)
 - [Q0.49 - Find Cartesian Quadrant of Point](./Problems/Level-1/Math/Q0.49-find-cartesian-quadrant-of-point) — `Beginner` (java)
