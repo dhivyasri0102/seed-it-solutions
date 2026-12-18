@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-64%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-64-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-65%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-65-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 64 | Math |
+| **Level 1** | 65 | Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 64 solutions
+- **JAVA**: 65 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.66 - Count Factors of a Number](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) |
 | 2026-12-18 | [Q0.77 - Reverse Number Triangle Pattern](./Problems/Level-1/Math/Q0.77-reverse-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.77-reverse-number-triangle-pattern) |
 | 2026-12-18 | [Q0.76 - Consecutive Number Triangle Pattern](./Problems/Level-1/Math/Q0.76-consecutive-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.76-consecutive-number-triangle-pattern) |
 | 2026-12-18 | [Q0.65 - Print Lowercase Alphabet N Times](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) |
@@ -44,14 +45,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.50 - Print 1 to N Using Goto](./Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto) |
 | 2026-12-17 | [Q0.51 - Check Odd or Even Without Arithmetic Operators](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) |
 | 2026-12-17 | [Q0.47 - Check Uppercase or Lowercase Letter](./Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter) |
-| 2026-12-17 | [Q0.21 - Format Two Numbers with Width Padding](./Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (64 Problems)</b></summary>
+<summary><b>Level 1 (65 Problems)</b></summary>
 
-#### Math (64)
+#### Math (65)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (java)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
@@ -111,6 +111,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.63 - Integer Multiplication Without Multiplication Operator](./Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator) — `Beginner` (java)
 - [Q0.64 - Sum of Even Numbers from 1 to N](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) — `Beginner` (java)
 - [Q0.65 - Print Lowercase Alphabet N Times](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) — `Beginner` (java)
+- [Q0.66 - Count Factors of a Number](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) — `Beginner` (java)
 - [Q0.72 - Solid Square Star Pattern](./Problems/Level-1/Math/Q0.72-solid-square-star-pattern) — `Beginner` (java)
 - [Q0.73 - Solid Rectangle Star Pattern](./Problems/Level-1/Math/Q0.73-solid-rectangle-star-pattern) — `Beginner` (java)
 - [Q0.74 - Right Angled Triangle Star Pattern](./Problems/Level-1/Math/Q0.74-right-angled-triangle-star-pattern) — `Beginner` (java)

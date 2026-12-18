@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T07:49:02.936Z",
+  "lastSynced": "2026-12-18T16:39:17.228Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -1217,6 +1217,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T07:49:02.936Z"
+    },
+    "Q0.66": {
+      "questionId": "Q0.66",
+      "title": "Count Factors of a Number",
+      "slug": "basic-level-1-looping-5",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.66-count-factors-of-a-number",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T16:39:17.228Z"
     }
   },
   "projects": {}
