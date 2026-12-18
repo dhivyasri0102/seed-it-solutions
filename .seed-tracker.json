@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T06:51:20.480Z",
+  "lastSynced": "2026-12-18T06:55:46.883Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -989,6 +989,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T06:51:20.480Z"
+    },
+    "Q0.56": {
+      "questionId": "Q0.56",
+      "title": "Sum of Factorials from 1 to N",
+      "slug": "basic-level-0-looping-5",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.56-sum-of-factorials-from-1-to-n",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T06:55:46.883Z"
     }
   },
   "projects": {}
