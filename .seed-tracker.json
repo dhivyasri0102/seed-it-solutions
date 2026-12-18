@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T07:13:25.689Z",
+  "lastSynced": "2026-12-18T07:17:15.616Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -1046,6 +1046,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T07:13:25.689Z"
+    },
+    "Q0.73": {
+      "questionId": "Q0.73",
+      "title": "Solid Rectangle Star Pattern",
+      "slug": "basic-level-0-patterns-2",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.73-solid-rectangle-star-pattern",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T07:17:15.616Z"
     }
   },
   "projects": {}
