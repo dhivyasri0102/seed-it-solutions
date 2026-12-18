@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T07:23:03.634Z",
+  "lastSynced": "2026-12-18T07:24:20.476Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -1122,6 +1122,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T07:23:03.634Z"
+    },
+    "Q0.63": {
+      "questionId": "Q0.63",
+      "title": "Integer Multiplication Without Multiplication Operator",
+      "slug": "basic-level-1-looping-2",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T07:24:20.476Z"
     }
   },
   "projects": {}
