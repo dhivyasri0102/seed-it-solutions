@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-66%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-66-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-67%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-67-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 66 | Math |
+| **Level 1** | 67 | Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 66 solutions
+- **JAVA**: 67 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-26 | [Q0.78 - Inverted Reverse Number Triangle Pattern](./Problems/Level-1/Math/Q0.78-inverted-reverse-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.78-inverted-reverse-number-triangle-pattern) |
 | 2026-12-22 | [Q0.69 - Power Function Using Iteration](./Problems/Level-1/Math/Q0.69-power-function-using-iteration) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.69-power-function-using-iteration) |
 | 2026-12-18 | [Q0.66 - Count Factors of a Number](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) |
 | 2026-12-18 | [Q0.77 - Reverse Number Triangle Pattern](./Problems/Level-1/Math/Q0.77-reverse-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.77-reverse-number-triangle-pattern) |
@@ -44,14 +45,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/Math/Q0.45-check-vowel-or-consonant) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.45-check-vowel-or-consonant) |
 | 2026-12-17 | [Q0.52 - Print Numbers from 1 to N](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) |
 | 2026-12-17 | [Q0.50 - Print 1 to N Using Goto](./Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto) |
-| 2026-12-17 | [Q0.51 - Check Odd or Even Without Arithmetic Operators](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (66 Problems)</b></summary>
+<summary><b>Level 1 (67 Problems)</b></summary>
 
-#### Math (66)
+#### Math (67)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (java)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
@@ -119,6 +119,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.75 - Inverted Right Triangle Star Pattern](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) — `Beginner` (java)
 - [Q0.76 - Consecutive Number Triangle Pattern](./Problems/Level-1/Math/Q0.76-consecutive-number-triangle-pattern) — `Beginner` (java)
 - [Q0.77 - Reverse Number Triangle Pattern](./Problems/Level-1/Math/Q0.77-reverse-number-triangle-pattern) — `Beginner` (java)
+- [Q0.78 - Inverted Reverse Number Triangle Pattern](./Problems/Level-1/Math/Q0.78-inverted-reverse-number-triangle-pattern) — `Beginner` (java)
 
 </details>
 
